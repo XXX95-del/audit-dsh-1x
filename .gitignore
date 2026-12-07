@@ -1,0 +1,13 @@
+# secrets and local state — never commit
+keys/
+.pay/
+.tmp/
+node_modules/
+*.token
+license.token
+.env
+# data / build caches
+dist/
+.dsh-audit/
+.dsh-audit-sim/
+test-baseline.json
