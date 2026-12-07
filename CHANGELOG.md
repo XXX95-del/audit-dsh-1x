@@ -13,5 +13,5 @@ First public release of the DSH plugin build.
 - Closed-source build: obfuscated, self-contained package (no workspace or unpublished
   dependency resolution).
 
-Artifact: `releases/audit-dsh-1x-0.1.0.tgz` (59 entries, 131,701 B)
-SHA-256: `83749761afd80339d4f2c7809e079b13456d4e5864eb3cca72d57e3443756393`
+Artifact: `releases/audit-dsh-1x-0.1.0.tgz` (59 entries, 131,775 B)
+SHA-256: `af88ab810e3a4f5d89a28428dd98e98676b2b44fc231e7479932bc011f7aed35`
